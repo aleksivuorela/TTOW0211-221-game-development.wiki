@@ -15,7 +15,8 @@ I have experience programming games with various technologies: from real-time mu
 
 I would like to make a 2D platformer game for Android and release it to Google Play. I haven't made a platformer nor mobile game yet and I think it would be fun. Also releasing a game to Google Play would be nice addition to my portfolio.
 
-2D platformer game should be simple enough to finish during the course. I'd like to create some cool and unique mechanic in the game such as:
-* dashing through the levels Sonic style
-* sneaky stealth gameplay like Snake in Metal Gear Solid
-* difficult and epic boss fights as in Dark Souls
+2D platformer game should be simple enough to finish during the course. The controls are often annoying for mobile games, I really hate the on-screen controls that try to emulate a gamepad. I find the simple ones where you just tap the screen to jump in a endless runner to be the must fun. I would like to create a game like that with some unique and cool setting like:
+
+* bouncing off huge mushrooms and stuff in a trippy forest
+* jumping around in space with weird gravity
+* swimming and dashing under water in the ocean
