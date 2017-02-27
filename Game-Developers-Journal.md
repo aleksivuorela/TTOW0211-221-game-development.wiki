@@ -13,10 +13,12 @@ I have experience programming games with various technologies: from real-time mu
 ## Pre-course Assignments
 ### PCA4
 
-I would like to make a 2D platformer game for Android and release it to Google Play. I haven't made a platformer nor mobile game yet and I think it would be fun. Also releasing a game to Google Play would be nice addition to my portfolio.
+I would like to make a 2D platformer game for Android and release it to Google Play. I haven't made a platformer nor mobile game yet and I think it would be fun. 2D platformer game should be simple enough to finish during the course. 
 
-2D platformer game should be simple enough to finish during the course. The controls are often annoying for mobile games, I really hate the on-screen controls that try to emulate a gamepad. I find the simple ones where you just tap the screen to jump in a endless runner to be the must fun. I would like to create a game like that with some unique and cool setting like:
+The controls are often annoying for mobile games, I really hate the on-screen controls that try to emulate a gamepad. I find the simple ones where you just tap the screen to jump in a endless runner to be the must fun. I would like to create a game like that with some unique and cool setting like:
 
-* bouncing off huge mushrooms and stuff in a trippy forest
-* jumping around in space with weird gravity
-* swimming and dashing under water in the ocean
+1. jumping around in space with weird gravity and a jetpack
+2. bouncing off huge mushrooms in a trippy forest
+3. swimming and dashing under water in the ocean
+4. driving a mine cart on rails in a spooky mine
+5. swinging through the jungle on vines as a monkey
