@@ -17,8 +17,16 @@ I would like to make a 2D platformer game for Android and release it to Google P
 
 The controls are often annoying for mobile games, I really hate the on-screen controls that try to emulate a gamepad. I find the simple ones where you just tap the screen to jump in a endless runner to be the must fun. I would like to create a game like that with some unique and cool setting like:
 
-1. jumping around in space with weird gravity and a jetpack
-2. bouncing off huge mushrooms in a trippy forest
-3. swimming and dashing under water in the ocean
-4. driving a mine cart on rails in a spooky mine
-5. swinging through the jungle on vines as a monkey
+1\. bouncing off huge mushrooms in a trippy forest
+
+![](https://github.com/aleksivuorela/TTOW0211-221-game-development/blob/master/img/shroom_sprint.png)
+
+2\. jumping around in space with weird gravity and a jetpack
+
+![](https://github.com/aleksivuorela/TTOW0211-221-game-development/blob/master/img/space_goblins.png)
+
+3\. swimming and dashing under water in the ocean
+
+4\. driving a mine cart on rails in a spooky mine
+
+5\. swinging through the jungle on vines as a monkey
