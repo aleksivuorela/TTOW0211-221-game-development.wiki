@@ -2,6 +2,10 @@
 * [Introduction](#introduction)
 * [Pre-course Assignments](#pre-course-assignments)
     * [PCA4](#pca4)
+* [Lectures](#lectures)
+    * [6.3 - Game project experiences](#game-project-experiences)
+    * [7.3 - Manuscripting, synopsis](#manuscripting-synopsis)
+    * [13.3 - Game Design & Post-mortem Analysis](#game-design-and-post-mortem-analysis)
 
 ## Introduction
 
@@ -30,3 +34,54 @@ The controls are often annoying for mobile games, I really hate the on-screen co
 4\. driving a mine cart on rails in a spooky mine
 
 5\. swinging through the jungle on vines as a monkey
+
+## Lectures
+
+<a id="game-project-experiences"></a>
+
+### 6.3 - Game project experiences
+No notes.
+
+<a id="manuscripting-synopsis"></a>
+
+### 7.3 - Manuscripting, synopsis
+No notes.
+
+<a id="game-design-and-post-mortem-analysis"></a>
+
+### 13.3 - Game Design & Post-mortem Analysis
+
+**How Not to Release a Game**
+
+1. Say **_no to publisher_**! If you really need one, read the contract well.
+2. Don't release a game before people even know you're making it. Get a fanbase before release.
+3. A lot of features doesn't always mean it's a good game. Find the niche niche!
+
+**How to Make a Good Game**
+
+* Proper "core loop"
+* Couple of polished features
+* A lot of testing
+* Answer the **_WHY_**
+* Why do people play this game, why we differantiate from others, why are we making this game in the first place?
+
+**Post-mortem**
+
+* Was the game a hit? Why or why not?
+* What made the game especially good?
+* What's especially bad in this game?
+* How does it differentiate from other games?
+* What should they have done differently? (design or development vice)
+* Can you make same kind of game, why or why not?
+
+**Sales**
+
+_Gunnheim_
+* Costs: 124200e
+* Sales: 12000e
+* Result: <span style="color:red">-112200e</span>
+
+_Hypersensitive Bob_
+* Costs: 55200e
+* Sales: 2800e
+* Result: <span style="color:red">-52400e</span>
