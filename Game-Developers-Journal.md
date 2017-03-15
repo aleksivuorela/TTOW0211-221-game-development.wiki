@@ -37,7 +37,7 @@ The controls are often annoying for mobile games, I really hate the on-screen co
 
 ## Lectures
 
-<a id="game-project-experiences"></a>
+<a name="game-project-experiences"></a>
 
 ### 6.3 - Game project experiences
 No notes.
