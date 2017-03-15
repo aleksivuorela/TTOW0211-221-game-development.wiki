@@ -3,9 +3,9 @@
 * [Pre-course Assignments](#pre-course-assignments)
     * [PCA4](#pca4)
 * [Lectures](#lectures)
-    * [6.3 - Game project experiences](#game-project-experiences)
-    * [7.3 - Manuscripting, synopsis](#manuscripting-synopsis)
     * [13.3 - Game Design & Post-mortem Analysis](#game-design-and-post-mortem-analysis)
+    * [7.3 - Manuscripting, synopsis](#manuscripting-synopsis)
+    * [6.3 - Game project experiences](#game-project-experiences)
 
 ## Introduction
 
@@ -37,17 +37,7 @@ The controls are often annoying for mobile games, I really hate the on-screen co
 
 ## Lectures
 
-<a name="game-project-experiences"></a>
-
-### 6.3 - Game project experiences
-No notes.
-
-<a id="manuscripting-synopsis"></a>
-
-### 7.3 - Manuscripting, synopsis
-No notes.
-
-<a id="game-design-and-post-mortem-analysis"></a>
+<a name="game-design-and-post-mortem-analysis"></a>
 
 ### 13.3 - Game Design & Post-mortem Analysis
 
@@ -85,3 +75,13 @@ _Hypersensitive Bob_
 * Costs: 55200e
 * Sales: 2800e
 * Result: <span style="color:red">-52400e</span>
+
+<a name="manuscripting-synopsis"></a>
+
+### 7.3 - Manuscripting, synopsis
+No notes.
+
+<a name="game-project-experiences"></a>
+
+### 6.3 - Game project experiences
+No notes.
