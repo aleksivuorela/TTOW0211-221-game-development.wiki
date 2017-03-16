@@ -3,7 +3,6 @@
 * [Pre-course Assignments](#pre-course-assignments)
     * [PCA4](#pca4)
 * [Lectures](#lectures)
-    * [14.3 - Game Design Theory](#game-design-theory)
     * [13.3 - Game Design & Post-mortem Analysis](#game-design-and-post-mortem-analysis)
     * [7.3 - Manuscripting, synopsis](#manuscripting-synopsis)
     * [6.3 - Game project experiences](#game-project-experiences)
@@ -40,13 +39,11 @@ The controls are often annoying for mobile games, I really hate the on-screen co
 
 ## Lectures
 
-<a name="game-design-theory"></a>
-
-### 14.3 - Game Design Theory
-
 <a name="game-design-and-post-mortem-analysis"></a>
 
 ### 13.3 - Game Design & Post-mortem Analysis
+
+Today's guest speaker was Klaus Kääriäinen. He mostly talked about two games that his company SIEDI had released and how they failed. Key points that I gathered from the lecture:
 
 **How Not to Release a Game**
 
@@ -100,7 +97,7 @@ He also talked about creating characters for games, and the key point that I lea
 Today we had a lecture by Dmytro Zhovtobryukh, the CEO of Snowhound Games. He was talking about how to start an indie game company. Key points that I learned from the lecture:
 
 * Get your team together and make a game ready for releasing **before** establishing your company
-* "Fail fast, learn faster"
+* _"Fail fast, learn faster"_
 
 ## Project work
 
