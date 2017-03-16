@@ -86,12 +86,21 @@ _Hypersensitive Bob_
 <a name="manuscripting-synopsis"></a>
 
 ### 7.3 - Manuscripting, synopsis
-No notes.
+
+Today's lecture was about narrative in games by Ilari Miikkulainen. He was comparing game narrative to TV series (rather than movies), where every episode has some conflict and the suspense rises from episode to episode. This all boils down to the following arc that he introduced:
+
+![](http://4.bp.blogspot.com/_3myC4xuC1-g/ScHSSt2uOVI/AAAAAAAAAHw/PSdHCHhfDLk/s400/narrative_arc.jpg)
+
+He also talked about creating characters for games, and the key point that I learned was: _"Interesting characters make an interesting plot, not the other way around"_.
 
 <a name="game-project-experiences"></a>
 
 ### 6.3 - Game project experiences
-No notes.
+
+Today we had a lecture by Dmytro Zhovtobryukh, the CEO of Snowhound Games. He was talking about how to start an indie game company. Key points that I learned from the lecture:
+
+* Get your team together and make a game ready for releasing **before** establishing your company
+* "Fail fast, learn faster"
 
 ## Project work
 
@@ -99,7 +108,7 @@ Weekly recap of what I've done in the game project.
 
 ### Week 1
 
-We officially started the game project on 13.3. First thing that I did was start tracking my time spent on the project with [Toggl](https://toggl.com/) that Paavo suggested. It turned out to be very simple and useful little tool. On the first day I dabbled with the _First Person Character Controller_ from _Unity Standard Assets_. Also I made the character be able to pick up items.
+We officially started the game project on 13.3. First thing that I did was start tracking my time spent on the project with [Toggl](https://toggl.com/) that Paavo suggested. It turned out to be very simple and useful tool. On the first day I dabbled with the _First Person Character Controller_ from _Unity Standard Assets_. Also I made the character be able to pick up items.
 
 On the second day (14.3) I created the Unity project and Github repository for our game project. There was a little hassle with the _.gitignore_ file, because I didn't want to throw every file to Github. Turned out you only need the _Assets_ and _ProjectSettings_ folders, the rest Unity can generate itself. After I got the project + version control up and rolling, I started working on picking up and equipping **a crowbar** that our awesome artist Valtteri had created. It took longer than I expected, but I got it working!
 
