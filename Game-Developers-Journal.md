@@ -3,9 +3,12 @@
 * [Pre-course Assignments](#pre-course-assignments)
     * [PCA4](#pca4)
 * [Lectures](#lectures)
+    * [14.3 - Game Design Theory](#game-design-theory)
     * [13.3 - Game Design & Post-mortem Analysis](#game-design-and-post-mortem-analysis)
     * [7.3 - Manuscripting, synopsis](#manuscripting-synopsis)
     * [6.3 - Game project experiences](#game-project-experiences)
+* [Project work](#project-work)
+    * [Week 1](#week-1)
 
 ## Introduction
 
@@ -36,6 +39,10 @@ The controls are often annoying for mobile games, I really hate the on-screen co
 5\. swinging through the jungle on vines as a monkey
 
 ## Lectures
+
+<a name="game-design-theory"></a>
+
+### 14.3 - Game Design Theory
 
 <a name="game-design-and-post-mortem-analysis"></a>
 
@@ -85,3 +92,15 @@ No notes.
 
 ### 6.3 - Game project experiences
 No notes.
+
+## Project work
+
+Weekly recap of what I've done in the game project.
+
+### Week 1
+
+We officially started the game project on 13.3. First thing that I did was start tracking my time spent on the project with [Toggl](https://toggl.com/) that Paavo suggested. It turned out to be very simple and useful little tool. On the first day I dabbled with the _First Person Character Controller_ from _Unity Standard Assets_. Also I made the character be able to pick up items.
+
+On the second day (14.3) I created the Unity project and Github repository for our game project. There was a little hassle with the _.gitignore_ file, because I didn't want to throw every file to Github. Turned out you only need the _Assets_ and _ProjectSettings_ folders, the rest Unity can generate itself. After I got the project + version control up and rolling, I started working on picking up and equipping **a crowbar** that our awesome artist Valtteri had created. It took longer than I expected, but I got it working!
+
+**Weekly hour chart (Toggl): 12:00:11**
