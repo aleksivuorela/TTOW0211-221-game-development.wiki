@@ -109,4 +109,4 @@ We officially started the game project on 13.3. First thing that I did was start
 
 On the second day (14.3) I created the Unity project and Github repository for our game project. There was a little hassle with the _.gitignore_ file, because I didn't want to throw every file to Github. Turned out you only need the _Assets_ and _ProjectSettings_ folders, the rest Unity can generate itself. After I got the project + version control up and rolling, I started working on picking up and equipping **a crowbar** that our awesome artist Valtteri had created. It took longer than I expected, but I got it working!
 
-**Weekly hour chart (Toggl): 12:00:11**
+**Weekly hour chart (Toggl): _12:00:11_**
