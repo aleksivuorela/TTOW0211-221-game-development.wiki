@@ -103,7 +103,7 @@ Presentation is built around 18-months / 20 people / 1M EUR model (standard mode
 
 **Pre-Production Phase**
 
-* Usually only after the project is greenlit (=deal signed)
+* Usually only after the project is greenlit (= deal signed)
 * Core team is assembled, all disciplines work on prerequisities for production
     * Research, inspiration, benchmark, analysis
     * Documentation!
@@ -112,6 +112,24 @@ Presentation is built around 18-months / 20 people / 1M EUR model (standard mode
 * "To minimize experimentation and unknowns"
 * "To identify what the game needs" (Roadmap for the rest of the project)
 * Usually 2-6 months
+
+**Production Phase**
+
+* Production is divided to milestones:
+    * Milestones provide leverage and allow progress tracking
+    * Milestones are greenlighted and upon approval, developer receives MS payment
+* Vertical Slice (= 10-15 minutes demo of "final game"):
+    * Pros: Enables early marketing and press coverage as game appears "complete"
+    * Cons: To achieve VS target, in many cases throw-away code and assets need to be made and it easily sidetracks priorities on project level
+* Production ends in Beta, which is traditionally "content freeze"
+
+**Release, Updates, DLCs**
+
+* Community operation is very important nowadays!
+
+**Development Team**
+
+_Traditional setup_ has lead programmer, lead artist etc. _Self-reliant mini team_ doesn't have any leaders, so individual responsibility increases but it allows for more freedom.
 
 <a name="game-design-and-post-mortem-analysis"></a>
 
