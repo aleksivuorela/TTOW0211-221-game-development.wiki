@@ -3,6 +3,7 @@
 * [Pre-course Assignments](#pre-course-assignments)
     * [PCA4](#pca4)
 * [Lectures](#lectures)
+    * [20.3 - Commercial Game Production](#commercial-game-production)
     * [13.3 - Game Design & Post-mortem Analysis](#game-design-and-post-mortem-analysis)
     * [7.3 - Manuscripting, synopsis](#manuscripting-synopsis)
     * [6.3 - Game project experiences](#game-project-experiences)
@@ -38,6 +39,79 @@ The controls are often annoying for mobile games, I really hate the on-screen co
 5\. swinging through the jungle on vines as a monkey
 
 ## Lectures
+
+<a name="commercial-game-production"></a>
+
+### 20.3 - Commercial Game Production
+
+Today's lecture was about commercial game production by Mikko Tyni.
+
+Structure:
+ * Project life cycle
+ * Milestones
+ * Team structure
+ * Production methodology
+ 
+ Ballparks to begin with:
+
+ * Tony Hawk's Underground 2: **Optimized extreme** - 65 people in 1 year
+ * Starcraft 2: **Incumbent high-end case** - 350 people in 7 years
+
+Presentation is built around 18-months / 20 people / 1M EUR model (standard model). Most Finnish game studios work with this.
+
+**Life cycle of a game project**
+
+1. Concept phase: Idea -> Concept
+2. Greenlightning (approve concept, fund development)
+3. Pre-production
+4. Production
+5. (Post-production)
+6. Release
+7. DLC? Live? Sequel?
+-> New project pitch & sales (core team splits around the beta)
+
+**Ideas**
+
+* Game idea can spark from a dream/picture/mechanic/theme
+* Brainstorming process to generate and iterate ideas
+* Idea can also come from outside the team (e.g. publisher, client)
+* This phase is extremely challenging -> set some high level constraints early on
+* Vision is formed out of an idea -> snowball effect
+
+**Vision**
+
+* Core vision should be summed up to a one-liner:
+    * "Fresh take on citybuilder with politics and history" (Urban Empire)
+    * "Firefighter RTS with management gamepla" (Rescue)
+    * "Imagine Transport Tycoon within SimCity" (Cities in Motion)
+* Supplement with charts, pictures or video montage from existing games etc.
+
+**Concept Phase**
+
+* In concept phase, a game vision is internally greenlit and refined into a game concept
+* Solid game concept should have at least the following information:
+    * Working title (preferably with logo & tagline)
+    * Platform, Genre, Target Audience, Market/Competition, Play modes
+    * Business model (premium / F2P)
+    * Game Pillars (sentences that define, what the game will be)
+    * Core Loop(s) (repetitive parts of gameplay)
+    * Session & Play-through time
+    * Key Selling Points (derive from Game Pillars, but from marketing point-of-view)
+* 1-3 mid-game mockup screenshots to illustrate the intended look & feel
+* Preferably an early proof-of-concept prototype
+* Concept Phase ends with pitching of the Game Concept
+
+**Pre-Production Phase**
+
+* Usually only after the project is greenlit (=deal signed)
+* Core team is assembled, all disciplines work on prerequisities for production
+    * Research, inspiration, benchmark, analysis
+    * Documentation!
+    * Pipelines, architecture
+    * Standards, conventions, asset tests
+* "To minimize experimentation and unknowns"
+* "To identify what the game needs" (Roadmap for the rest of the project)
+* Usually 2-6 months
 
 <a name="game-design-and-post-mortem-analysis"></a>
 
