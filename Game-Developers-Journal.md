@@ -68,6 +68,7 @@ Presentation is built around 18-months / 20 people / 1M EUR model (standard mode
 5. (Post-production)
 6. Release
 7. DLC? Live? Sequel?
+
 -> New project pitch & sales (core team splits around the beta)
 
 **Ideas**
@@ -129,7 +130,12 @@ Presentation is built around 18-months / 20 people / 1M EUR model (standard mode
 
 **Development Team**
 
-_Traditional setup_ has lead programmer, lead artist etc. _Self-reliant mini team_ doesn't have any leaders, so individual responsibility increases but it allows for more freedom.
+* _Traditional setup_ has lead programmer, lead artist etc. _Self-reliant mini team_ doesn't have any leaders, so individual responsibility increases but it allows for more freedom.
+
+* Game producer is responsible of succesful completion of the project and delivery of the game
+    * In time, in budget, in agreeed quality and content
+    * Producer/Designer combination is in innate conflict!
+
 
 <a name="game-design-and-post-mortem-analysis"></a>
 
