@@ -3,6 +3,7 @@
 * [Pre-course Assignments](#pre-course-assignments)
     * [PCA4](#pca4)
 * [Lectures](#lectures)
+    * [21.3 - Game Graphics](#game-graphics)
     * [20.3 - Commercial Game Production](#commercial-game-production)
     * [13.3 - Game Design & Post-mortem Analysis](#game-design-and-post-mortem-analysis)
     * [7.3 - Manuscripting, synopsis](#manuscripting-synopsis)
@@ -39,6 +40,64 @@ The controls are often annoying for mobile games, I really hate the on-screen co
 5\. swinging through the jungle on vines as a monkey
 
 ## Lectures
+
+<a name="game-graphics"></a>
+
+### 21.3 - Game Graphics
+
+Today's lecture was about game graphics by Mikko Tyni. The lecture started with a bit of history of game graphics, which was really interesting.
+
+#### _3D Game Art_
+
+* In 3D space, 3D objects consist of polygons/faces that in turn are divided into triangles, edges and vertices. A collection of polygons is known as mesh.
+* These objects can have different surface materials that are either procedural or bitmaps, which are called textures.
+* Bitmap textures are projected on 3D geometry by assigning 2D texture coordinates known as UVs.
+* Creation of texture coordinates is called UV unwrapping: polygons are flattened.
+* Textures can be repeated multiple times on 3D surfaces. This is called tiling.
+* A 3D model always has a pivot. It is the point around which the movement and rotation of the model takes place.
+* Polygon count is the number of triangles on the object.
+* LOD = Level-of-Detail, more low-detail versions of the object can be used when it's seen further away.
+
+**Modeling techniques**
+
+* Polygonal modeling is the classic and most used modeling style in games. In polygonal or box modeling, the mesh is built "outwards" by extruding and subdiving.
+
+**Bones, rigs, skinning**
+
+* 3D objects can be animated using bones which are attached to certain vertices of the mesh, this is called **skinning**. Usually multiple bones influence the same vertices with different intensity - a process known as **weighting**. The skeleton configuration and setting up animation controllers is called **rigging**.
+* Mixamo AutoRigger allow for "one-click" easy automatized rigging and skinning of a character.
+
+**3D animation**
+
+* 3D animation takes place by moving and rotating bones over the timeline and manipulating their movement curves.
+* Kinematics systems are used to simulate movement chains (FK & IK), e.g. shoulder to hand.
+
+**Texturing**
+
+* Texturing is creation of texture maps. 
+* Different texture types include e.g. Diffuse, Normal, Alpha and Specular maps.
+
+**Rendering**
+
+* Rendering is the computation of the final picture where the entire 3D scene's geometry, texture and shading information are combined.
+
+#### _2D Game Art_
+
+**Categories**
+
+* Digital painting
+* Photo-sourced
+* Vector art
+* Pixel art
+
+By usage:
+* Concept art
+* In-game art
+* Animation
+* UI art
+* Marketing art
+* Motion graphics
+
 
 <a name="commercial-game-production"></a>
 
