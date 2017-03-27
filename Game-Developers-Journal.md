@@ -3,6 +3,7 @@
 * [Pre-course Assignments](#pre-course-assignments)
     * [PCA4](#pca4)
 * [Lectures](#lectures)
+    * [27.3 - Game Graphics](#game-graphics2)
     * [21.3 - Game Graphics](#game-graphics)
     * [20.3 - Commercial Game Production](#commercial-game-production)
     * [13.3 - Game Design & Post-mortem Analysis](#game-design-and-post-mortem-analysis)
@@ -39,7 +40,13 @@ The controls are often annoying for mobile games, I really hate the on-screen co
 
 5\. swinging through the jungle on vines as a monkey
 
-## Lectures
+## Lectures 
+
+<a name="game-graphics2"></a>
+
+### 27.3 - Game Graphics 2
+
+Today's lecture was by Mikko Tyni once again and it was mostly stuff about Art Director's role. It was not very interesting because it doesn't concern me at all as I'm strictly a programmer. Mikko showed us some pitch material from real games which was nice to see, but we were not allowed to take photographs of it.
 
 <a name="game-graphics"></a>
 
