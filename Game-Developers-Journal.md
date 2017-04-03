@@ -3,6 +3,7 @@
 * [Pre-course Assignments](#pre-course-assignments)
     * [PCA4](#pca4)
 * [Lectures](#lectures)
+    * [3.4 - Game Development](#game-development)
     * [27.3 - Game Graphics](#game-graphics2)
     * [21.3 - Game Graphics](#game-graphics)
     * [20.3 - Commercial Game Production](#commercial-game-production)
@@ -41,6 +42,99 @@ The controls are often annoying for mobile games, I really hate the on-screen co
 5\. swinging through the jungle on vines as a monkey
 
 ## Lectures 
+
+<a name="game-development"></a>
+
+### 3.4 - Game Development
+
+The lecture was about mobile game development by Mikko Tyni.
+
+**Publisher**
+
+* Publisher is not needed, but provides marketing muscle
+    * They have good connections and can get your game featured
+
+**Why F2P?**
+
+* Leading business model in gaming (both mobile and PC)
+    * Over 90% of all mobile games revenue in 2016
+* Minimal barrier of entry for the user
+* Theoretically unlimited revenue opportunity
+* F2P vs Premium:
+    * "Premium game is a store that sells only one item!"
+
+**Development of F2P game**
+
+* MVP (Minimum Viable Product) philosophy prevails
+* Game should be released to market as fast as actual "offline" production is just a portion of its life span - think the game as a service that will be "on" forever
+
+**Soft Launch**
+
+* Game is released for test market(s) that resembles intended main market
+* Purpose of the Soft Launch is to gather data on its market performance and user behavior
+
+**Global Launch**
+
+* Release of the game to all markets
+    * Localized versions for all market-relevant languages
+    * Not just language but complete "culturalization"!
+* Most of the UA budget is spent right around Global Launch
+    * Digital marketplace featuring
+    * Advertising campaigns
+    * Youtubers
+    * Press coverage
+    * Paid downloads
+* Active community
+
+**Servicing / Live**
+
+* Most modern mobile game life span can be divided to Production & Live phases
+* During Live phase the game is regularly updated and new content released
+* Games are usually live for at least 2-3 years, no actual limit exists
+
+**Development teams**
+
+* Modern mobile game development has its roots in Agile/Lean driven thinking
+* Ideal of small, highly autonomous expert teams without rigid hierarchy
+    * "6 guys, 6 months" mentality
+
+**Marketing & User Acquisition**
+
+* Mobile game marketing is centered on User Acquisition (UA)
+* Both paid and viral UA exists
+    * Viral hits such as Flappy Bird are very rare
+    * Paid installs help provide initial chart boost
+* UA costs are going through the roof: in Q4/2016 ~$4 per loyal user (opens app 3+ times)
+
+#### _Mobile game Art_
+
+**Challenges**
+
+* Variety of devies
+    * Layouts: landscape / portrait
+* Optimazation! App size should not grow too much
+* Localization friendly design
+
+**UI/UX design**
+
+* In short: UI = looks, UX = functionality
+* Design ground up for touchscreen, "porting" of keyboard & mouse bound games rarely works well
+* Conform with conventions!
+
+**2D Art**
+
+* Usually high-res raster images based on vector art
+    * Pure vector art performs sub-par on many mobile processors
+
+**3D Art**
+
+* Performance issues are still there
+    * Multi-channel texturing is costy
+    * Texture memory optimization is the key
+    * Alphas should be avoided
+* Polygon resolution practically has no hard limits
+    * Hero assets usually ca. 5000-10 000 tris
+
 
 <a name="game-graphics2"></a>
 
