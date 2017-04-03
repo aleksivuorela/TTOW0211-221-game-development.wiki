@@ -3,7 +3,7 @@
 * [Pre-course Assignments](#pre-course-assignments)
     * [PCA4](#pca4)
 * [Lectures](#lectures)
-    * [3.4 - Game Development](#game-development)
+    * [3.4 - Mobile Game Development](#mobile-game-development)
     * [27.3 - Game Graphics](#game-graphics2)
     * [21.3 - Game Graphics](#game-graphics)
     * [20.3 - Commercial Game Production](#commercial-game-production)
@@ -43,9 +43,9 @@ The controls are often annoying for mobile games, I really hate the on-screen co
 
 ## Lectures 
 
-<a name="game-development"></a>
+<a name="mobile-game-development"></a>
 
-### 3.4 - Game Development
+### 3.4 - Mobile Game Development
 
 The lecture was about mobile game development by Mikko Tyni.
 
@@ -134,6 +134,25 @@ The lecture was about mobile game development by Mikko Tyni.
     * Alphas should be avoided
 * Polygon resolution practically has no hard limits
     * Hero assets usually ca. 5000-10 000 tris
+
+#### _F2P 101_
+
+* Game is provided as a service, not as standalone, one-time edition
+    * Players expect game to provide fresh content and genuine progression
+* "Bartle types" - 4 core gamer types:
+![](https://repignite.com/wp-content/uploads/2014/07/richard-bartle-player-types.jpg)
+
+**Core Loop**
+
+* Should always be free
+
+![](http://3.bp.blogspot.com/-6Cd4qafAjf8/UFG0-DX8hwI/AAAAAAAAAgU/jdUJo9PRNCA/s640/Presentation2-1.jpg)
+![](http://i.imgur.com/vNX98ap.jpg)
+
+**Retention**
+
+* Retention = User returning to the game after 1st/Nth playing session
+* Only by high retention monetization can happen!
 
 
 <a name="game-graphics2"></a>
