@@ -397,19 +397,19 @@ _20.3 - 26.3_
 On the second week I created the **inventory system** for our game and the **flashlight**. Also I fixed a lot of stuff like the equipped item clipping through objects. I solved it by adding a second camera which renders only the equipped item using a different culling mask.
 
 ### Week 3
-_27.3 - 3.4_
+_27.3 - 2.4_
 
-I created the **interact system** for our game where the player can interact with items and objects in the game by pressing E. I continued to work on the inventory and finished it. Also I added new objects to the game that our artist had created!
+I created the **interact system** for our game where the player can interact with items and objects in the game by pressing E. I continued to work on the inventory and finished it. Also I added new objects to the game that our artist had created.
 
 ### Week 4
-_4.4 - 9.4_
+_3.4 - 9.4_
 
 I created a new custom **FPSController** for our game as the one in Standard Assets wasn't quite enough for our needs. I mixed together the one found in Standard Assets, FPSWalkerEnhanced (made by the Unity community) and some of my own stuff.
 
 ### Week 5
 _10.4 - 16.4_
 
-I created the **door system** for our game, where the door can be opened with a key or can be broken with a crowbar. I also did animations for opening the doors and swinging the crowbar. Updates to interact system.
+I created the **door system** for our game, where the doors can be opened with a key or can be broken with a crowbar. I also did animations for opening the doors and swinging the crowbar. Also did lots of updates to the interact system.
 
 ### Week 6
 _17.4 - 24.4_
