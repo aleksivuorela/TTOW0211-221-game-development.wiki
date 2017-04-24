@@ -385,6 +385,7 @@ Today we had a lecture by Dmytro Zhovtobryukh, the CEO of Snowhound Games. He wa
 Weekly recap of what I've done in the game project.
 
 ### Week 1
+_13.3 - 19.3_
 
 We officially started the game project on 13.3. First thing that I did was start tracking my time spent on the project with [Toggl](https://toggl.com/) that Paavo suggested. It turned out to be very simple and useful tool. On the first day I dabbled with the _First Person Character Controller_ from _Unity Standard Assets_. Also I made the character be able to pick up items.
 
@@ -406,7 +407,7 @@ I created a new custom **FPSController** for our game as the one in Standard Ass
 
 I created the **door system** for our game, where the door can be opened with a key or can be broken with a crowbar. I also did animations for opening the doors and swinging the crowbar.
 
-## Week 5
+### Week 5
 
 This was the final week before the demo and I had to do a huge crunch to finish it. I started by creating the win condition for our game, which is the _Boat quest_. In the quest, the player must first find the boat's motor and then carry it to the boat (created **CarryObject** system for this). After carrying the motor to the boat, you can attach it to the boat. After that, the player must find gasoline because the fuel tank is empty. After finding it, the player can fill up the fuel tank and sail away from the island to victory!
 
