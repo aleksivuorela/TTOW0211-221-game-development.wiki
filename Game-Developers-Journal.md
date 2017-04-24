@@ -420,4 +420,4 @@ I created the shooting system, which added a second win condition to the game by
 
 Finally, I added **stamina system** for the player, player death effect, drinking alcohol to improve stamina + fear level, cheat console for Paavo (:D) and lots of sounds to the game, such as footsteps depending on surface. After adding the sounds, the game actually turned out pretty scary surprisingly! I'm very happy how the game turned out, but more time to finish it would've been great!
 
-**=> Total hours spent on project from Toggl: ~200h **
+** => Total hours spent on project from Toggl: ~200h **
