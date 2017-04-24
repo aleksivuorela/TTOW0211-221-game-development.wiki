@@ -391,26 +391,35 @@ We officially started the game project on 13.3. First thing that I did was start
 
 On the second day (14.3) I created the Unity project and Github repository for our game project. There was a little hassle with the _.gitignore_ file, because I didn't want to throw every file to Github. Turned out you only need the _Assets_ and _ProjectSettings_ folders, the rest Unity can generate itself. After I got the project + version control up and rolling, I started working on picking up and equipping **a crowbar** that our awesome artist Valtteri had created. It took longer than I expected, but I got it working!
 
-**Weekly hour chart (Toggl): _12:00:11_**
-
 ### Week 2
+_20.3 - 26.3_
 
 On the second week I created the **inventory system** for our game and the **flashlight**. Also I fixed a lot of stuff like the equipped item clipping through objects. I solved it by adding a second camera which renders only the equipped item using a different culling mask.
 
 ### Week 3
+_27.3 - 3.4_
 
 I created the **interact system** for our game where the player can interact with items and objects in the game by pressing E. I continued to work on the inventory and finished it. Also I added new objects to the game that our artist had created!
 
 ### Week 4
+_4.4 - 9.4_
 
 I created a new custom **FPSController** for our game as the one in Standard Assets wasn't quite enough for our needs. I mixed together the one found in Standard Assets, FPSWalkerEnhanced (made by the Unity community) and some of my own stuff.
 
-I created the **door system** for our game, where the door can be opened with a key or can be broken with a crowbar. I also did animations for opening the doors and swinging the crowbar.
+**Toggl hours this week: _19h_**
 
 ### Week 5
+_10.4 - 16.4_
+
+I created the **door system** for our game, where the door can be opened with a key or can be broken with a crowbar. I also did animations for opening the doors and swinging the crowbar. Updates to interact system.
+
+### Week 5
+_17.4 - 24.4_
 
 This was the final week before the demo and I had to do a huge crunch to finish it. I started by creating the win condition for our game, which is the _Boat quest_. In the quest, the player must first find the boat's motor and then carry it to the boat (created **CarryObject** system for this). After carrying the motor to the boat, you can attach it to the boat. After that, the player must find gasoline because the fuel tank is empty. After finding it, the player can fill up the fuel tank and sail away from the island to victory!
 
 I created the shooting system, which added a second win condition to the game by killing the monster. I also created animations for shooting/reloading and the particle effect for the muzzle flash.
 
 Finally, I added **stamina system** for the player, player death effect, drinking alcohol to improve stamina + fear level, cheat console for Paavo (:D) and lots of sounds to the game, such as footsteps depending on surface. After adding the sounds, the game actually turned out pretty scary surprisingly! I'm very happy how the game turned out, but more time to finish it would've been great!
+
+**=> Total hours spent on project from Toggl: ~200h **
