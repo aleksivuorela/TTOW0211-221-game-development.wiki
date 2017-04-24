@@ -16,7 +16,7 @@
     * [Week 3](#week-3)
     * [Week 4](#week-4)
     * [Week 5](#week-5)
-
+    * [Week 6](#week-6)
 ## Introduction
 
 Greetings, I'm Aleksi and I'm doing my 3rd year studies in software engineering at JAMK.
@@ -411,7 +411,7 @@ _10.4 - 16.4_
 
 I created the **door system** for our game, where the door can be opened with a key or can be broken with a crowbar. I also did animations for opening the doors and swinging the crowbar. Updates to interact system.
 
-### Week 5
+### Week 6
 _17.4 - 24.4_
 
 This was the final week before the demo and I had to do a huge crunch to finish it. I started by creating the win condition for our game, which is the _Boat quest_. In the quest, the player must first find the boat's motor and then carry it to the boat (created **CarryObject** system for this). After carrying the motor to the boat, you can attach it to the boat. After that, the player must find gasoline because the fuel tank is empty. After finding it, the player can fill up the fuel tank and sail away from the island to victory!
