@@ -12,6 +12,10 @@
     * [6.3 - Game project experiences](#game-project-experiences)
 * [Project work](#project-work)
     * [Week 1](#week-1)
+    * [Week 2](#week-2)
+    * [Week 3](#week-3)
+    * [Week 4](#week-4)
+    * [Week 5](#week-5)
 
 ## Introduction
 
