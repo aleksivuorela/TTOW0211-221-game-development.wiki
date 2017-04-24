@@ -406,8 +406,6 @@ _4.4 - 9.4_
 
 I created a new custom **FPSController** for our game as the one in Standard Assets wasn't quite enough for our needs. I mixed together the one found in Standard Assets, FPSWalkerEnhanced (made by the Unity community) and some of my own stuff.
 
-**Toggl hours this week: _19h_**
-
 ### Week 5
 _10.4 - 16.4_
 
