@@ -431,4 +431,4 @@ My main roles in the project were:
 
 * Unity project coordination: I had most experience with Unity in the team so I managed integrating stuff that people had created on their own: adding graphical assets to the game, merging code/scenes etc. I knew from past experience about the painful merge conflicts of scenes. I tried out the **UnityYAMLMerge** tool in this project ([Good tutorial](http://werc.iridia.fr/Blog/2016/02/11/0/)) to fix them and it worked quite well, but manual conflict solving was needed often too.
 
-### ==> Grade suggestion: 5
+### => Grade suggestion: 5
