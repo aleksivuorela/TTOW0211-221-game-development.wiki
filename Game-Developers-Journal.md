@@ -18,6 +18,7 @@
     * [Week 5](#week-5)
     * [Week 6](#week-6)
     * [Self evaluation](#self-evaluation)
+
 ## Introduction
 
 Greetings, I'm Aleksi and I'm doing my 3rd year studies in software engineering at JAMK.
@@ -47,6 +48,8 @@ The controls are often annoying for mobile games, I really hate the on-screen co
 5\. swinging through the jungle on vines as a monkey
 
 ## Lectures 
+
+Notes from the lectures whenever I wrote them down.
 
 <a name="mobile-game-development"></a>
 
