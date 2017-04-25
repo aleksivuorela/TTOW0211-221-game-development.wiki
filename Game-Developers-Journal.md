@@ -419,7 +419,7 @@ This was the final week before the demo and I had to do a huge crunch to finish 
 
 Next, I created the **shooting system**, which added a second win condition to the game by killing the monster. I also created animations for shooting/reloading and the particle effect for the muzzle flash.
 
-Finally, I added **stamina system** for the player, player death effects, victory/defeat screens, drinking alcohol to improve stamina + reduce fear level, cheat console for Paavo (:D) and lots of sounds to the game, such as footsteps depending on the surface. After adding the sounds, the game actually turned out pretty scary surprisingly! I'm very happy how the game turned out, but more time to finish it would've been great!
+Finally, I added stamina for the player, player death effects, victory/defeat screens, drinking alcohol to improve stamina + reduce fear level, cheat console for Paavo (:D) and lots of sounds to the game, such as footsteps depending on the surface. After adding the sounds, the game actually turned out pretty scary surprisingly! I'm very happy how the game turned out, but more time to finish it would've been great!
 
 ### => Total hours spent on project (Toggl): ~200h
 
