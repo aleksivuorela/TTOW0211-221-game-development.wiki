@@ -17,6 +17,7 @@
     * [Week 4](#week-4)
     * [Week 5](#week-5)
     * [Week 6](#week-6)
+    * [Self evaluation](#self-evaluation)
 ## Introduction
 
 Greetings, I'm Aleksi and I'm doing my 3rd year studies in software engineering at JAMK.
@@ -421,6 +422,8 @@ Next, I created the **shooting system**, which added a second win condition to t
 Finally, I added **stamina system** for the player, player death effects, victory/defeat screens, drinking alcohol to improve stamina + reduce fear level, cheat console for Paavo (:D) and lots of sounds to the game, such as footsteps depending on the surface. After adding the sounds, the game actually turned out pretty scary surprisingly! I'm very happy how the game turned out, but more time to finish it would've been great!
 
 ### => Total hours spent on project (Toggl): ~200h
+
+### Self evaluation
 
 My main roles in the project were:
 
